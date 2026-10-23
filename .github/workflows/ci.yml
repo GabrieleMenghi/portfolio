@@ -1,10 +1,12 @@
 name: CI
 
-# Un push di sola documentazione non passa dalla CI e non fa deploy.
+# Un push di sola documentazione non passa dalla CI e non fa deploy. Per ripubblicare senza
+# modifiche (es. immagine base Node aggiornata): Actions → CI → «Run workflow» su main.
 on:
   push:
     branches: [main]
     paths-ignore: ["**.md"]
+  workflow_dispatch:
   pull_request:
     paths-ignore: ["**.md"]
 
@@ -24,7 +26,7 @@ jobs:
 
   immagine:
     needs: verifica
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: read
