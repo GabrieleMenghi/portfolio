@@ -267,7 +267,7 @@ export const intents: Intent[] = [
       "in cosa sei bravo",
     ],
     answer:
-      "Linguaggi: C#, TypeScript, JavaScript, PHP, SQL, HTML/CSS.\nFramework: .NET, Node.js, Angular, Next.js, React, Tailwind CSS.\nDati e DevOps: SQL Server, MySQL, PostgreSQL, Docker, Kubernetes, Git, CI/CD, Swagger/OpenAPI.\nAI: sviluppo con agenti come Claude Code.",
+      "Linguaggi: C#, TypeScript, JavaScript, PHP, SQL, HTML/CSS.\nFramework: .NET, Node.js, Angular, Next.js, React, Tailwind CSS.\nDati e DevOps: SQL Server, MySQL, PostgreSQL, RabbitMQ, Docker, Kubernetes, Git, CI/CD, Swagger/OpenAPI.\nAI: sviluppo con agenti come Claude Code.",
     next: ["backend", "frontend", "devops"],
   },
   {
@@ -418,7 +418,7 @@ export const intents: Intent[] = [
     id: "cv",
     label: "Posso avere il tuo CV?",
     questions: ["posso avere il tuo cv", "curriculum", "cv", "scaricare il curriculum", "cv in pdf", "resume"],
-    answer: `Certo: scrivimi a ${email} e ti mando il CV in PDF.`,
+    answer: `Certo: lo scarichi in PDF dal pulsante "Scarica CV" in fondo alla pagina, oppure scrivimi a ${email}.`,
     next: ["contatti", "esperienza"],
   },
   {

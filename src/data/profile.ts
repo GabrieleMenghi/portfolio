@@ -46,7 +46,7 @@ export const profile = {
     "Ho lavorato su architetture a microservizi con Docker e Kubernetes. Oggi porto progetti dall'idea alla produzione usando gli agenti AI di coding come acceleratore, tenendo io le decisioni, i test e la qualità.",
   ],
   /** Percorso di un CV pubblicabile in public/ (senza indirizzo e telefono); null nasconde il pulsante */
-  cvUrl: null as string | null,
+  cvUrl: "/cv.pdf" as string | null,
   available: true,
 };
 
@@ -135,7 +135,7 @@ export const experiences: Experience[] = [
 export const skills: SkillGroup[] = [
   { name: "Linguaggi", items: ["C#", "TypeScript", "JavaScript", "PHP", "SQL", "HTML / CSS"] },
   { name: "Framework", items: [".NET", "Node.js", "Angular", "Next.js", "React", "Tailwind CSS"] },
-  { name: "Dati & DevOps", items: ["SQL Server", "MySQL", "PostgreSQL", "Docker", "Kubernetes", "Git", "CI/CD", "Swagger / OpenAPI"] },
+  { name: "Dati & DevOps", items: ["SQL Server", "MySQL", "PostgreSQL", "RabbitMQ", "Docker", "Kubernetes", "Git", "CI/CD", "Swagger / OpenAPI"] },
   { name: "AI", items: ["Claude Code", "Sviluppo con agenti AI", "Revisione del codice generato"] },
 ];
 
@@ -145,8 +145,8 @@ export const contacts: Contact[] = [
   { label: "Email", value: "gabry.menghi01@gmail.com", href: "mailto:gabry.menghi01@gmail.com" },
   {
     label: "LinkedIn",
-    value: "linkedin.com/in/gabriele-menghi505787296",
-    href: "https://linkedin.com/in/gabriele-menghi505787296",
+    value: "linkedin.com/in/gabriele-menghi-505787296",
+    href: "https://linkedin.com/in/gabriele-menghi-505787296",
   },
   { label: "GitHub", value: "github.com/GabrieleMenghi", href: "https://github.com/GabrieleMenghi" },
 ];
