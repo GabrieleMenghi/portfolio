@@ -127,7 +127,7 @@ export default function Projects() {
     <>
       <div className="grid gap-6 md:grid-cols-2">
         {projects.map((p, i) => (
-          <Reveal key={p.slug} delay={i * 100} className="h-full">
+          <Reveal key={p.slug} delay={i * 100} className="h-full md:last:odd:col-span-2">
             <SpotlightCard className="h-full transition-transform duration-300 hover:-translate-y-1">
               <button
                 onClick={() => {

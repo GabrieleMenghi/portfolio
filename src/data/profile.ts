@@ -70,6 +70,24 @@ export const projects: Project[] = [
     flow: ["Cliente / Staff", "Caddy", "Next.js", "PostgreSQL", "Worker", "Email · Push"],
   },
   {
+    slug: "app-mobile",
+    title: "App mobile multigiocatore",
+    tagline: "Gioco di gruppo in tempo reale per iPhone e Android, progetto personale.",
+    tags: ["TypeScript", "React", "Capacitor", "Node.js", "WebSocket"],
+    problem:
+      "Far giocare insieme un gruppo di persone, ognuna dal proprio telefono, con lo stato della partita sempre allineato e senza che un giocatore possa scoprire le informazioni riservate agli altri.",
+    solution:
+      "Un'app per iPhone e Android pubblicata su App Store e Google Play, ideata e sviluppata in autonomia. Il server Node.js tiene lo stato della partita: i telefoni inviano solo azioni via WebSocket e ognuno riceve soltanto ciò che può vedere. Ci sono anche account facoltativi e acquisti in-app.",
+    ai: "Sviluppata con Claude Code. Decisioni di progetto documentate, test automatici e controlli in CI verificano il lavoro dell'agente.",
+    results: [
+      "Pubblicata su App Store e Google Play",
+      "Partite in tempo reale via WebSocket",
+      "Un solo codice per iPhone, Android e web",
+      "Test automatici e deploy da GitHub Actions",
+    ],
+    flow: ["App iOS / Android", "WebSocket", "Server Node.js", "Vista per giocatore"],
+  },
+  {
     slug: "portfolio",
     title: "Questo sito",
     tagline: "Portfolio interattivo con chat e modalità terminale.",
@@ -104,7 +122,7 @@ export const experiences: Experience[] = [
     highlights: [
       "Sviluppo backend in C# / .NET",
       "Sviluppo frontend con Angular",
-      "Microservizi con Docker e Kubernetes",
+      "Microservizi con Docker e Kubernetes; utilizzo di Elasticsearch",
       "Progettazione e documentazione di API con Swagger / OpenAPI",
       "Testing, versionamento con Git e pratiche di CI/CD",
     ],
@@ -135,7 +153,7 @@ export const experiences: Experience[] = [
 export const skills: SkillGroup[] = [
   { name: "Linguaggi", items: ["C#", "TypeScript", "JavaScript", "PHP", "SQL", "HTML / CSS"] },
   { name: "Framework", items: [".NET", "Node.js", "Angular", "Next.js", "React", "Tailwind CSS"] },
-  { name: "Dati & DevOps", items: ["SQL Server", "MySQL", "PostgreSQL", "RabbitMQ", "Docker", "Kubernetes", "Git", "CI/CD", "Swagger / OpenAPI"] },
+  { name: "Dati & DevOps", items: ["SQL Server", "MySQL", "PostgreSQL", "Elasticsearch", "RabbitMQ", "Docker", "Kubernetes", "Git", "CI/CD", "Swagger / OpenAPI"] },
   { name: "AI", items: ["Claude Code", "Sviluppo con agenti AI", "Revisione del codice generato"] },
 ];
 

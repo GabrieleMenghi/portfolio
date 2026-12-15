@@ -221,7 +221,7 @@ export const intents: Intent[] = [
       "microservizi",
     ],
     answer:
-      "In Fortech S.r.l. a Rimini, da giugno 2023 ad aprile 2026, ero sviluppatore in un team di sei persone focalizzato sul backend. Sviluppavo in C#/.NET e in Angular, su un'architettura a microservizi con Docker e Kubernetes. Progettavo e documentavo le API con Swagger/OpenAPI, e mi occupavo di test, versionamento con Git e pratiche di CI/CD.",
+      "In Fortech S.r.l. a Rimini, da giugno 2023 ad aprile 2026, ero sviluppatore in un team di sei persone focalizzato sul backend. Sviluppavo in C#/.NET e in Angular, su un'architettura a microservizi con Docker e Kubernetes, e ho usato Elasticsearch. Progettavo e documentavo le API con Swagger/OpenAPI, e mi occupavo di test, versionamento con Git e pratiche di CI/CD.",
     next: ["backend", "devops"],
   },
   {
@@ -267,7 +267,7 @@ export const intents: Intent[] = [
       "in cosa sei bravo",
     ],
     answer:
-      "Linguaggi: C#, TypeScript, JavaScript, PHP, SQL, HTML/CSS.\nFramework: .NET, Node.js, Angular, Next.js, React, Tailwind CSS.\nDati e DevOps: SQL Server, MySQL, PostgreSQL, RabbitMQ, Docker, Kubernetes, Git, CI/CD, Swagger/OpenAPI.\nAI: sviluppo con agenti come Claude Code.",
+      "Linguaggi: C#, TypeScript, JavaScript, PHP, SQL, HTML/CSS.\nFramework: .NET, Node.js, Angular, Next.js, React, Tailwind CSS.\nDati e DevOps: SQL Server, MySQL, PostgreSQL, Elasticsearch, RabbitMQ, Docker, Kubernetes, Git, CI/CD, Swagger/OpenAPI.\nAI: sviluppo con agenti come Claude Code.",
     next: ["backend", "frontend", "devops"],
   },
   {
@@ -297,9 +297,9 @@ export const intents: Intent[] = [
   {
     id: "database",
     label: "Che database usi?",
-    questions: ["database", "sql", "sql server", "mysql", "postgresql", "postgres", "drizzle", "orm"],
+    questions: ["database", "sql", "sql server", "mysql", "postgresql", "postgres", "elasticsearch", "drizzle", "orm"],
     answer:
-      "Ho lavorato con SQL Server e MySQL. Per Razor Gestionale ho scelto PostgreSQL con Drizzle ORM, anche per i vincoli che impediscono a due appuntamenti di sovrapporsi.",
+      "Ho lavorato con SQL Server e MySQL, e in Fortech ho usato anche Elasticsearch. Per Razor Gestionale ho scelto PostgreSQL con Drizzle ORM, anche per i vincoli che impediscono a due appuntamenti di sovrapporsi.",
     next: ["razor-stack", "backend"],
   },
 
@@ -347,8 +347,8 @@ export const intents: Intent[] = [
     label: "Che progetti hai realizzato?",
     questions: ["che progetti hai realizzato", "progetti", "portfolio", "cosa hai costruito", "lavori personali", "side project", "esempi di lavori"],
     answer:
-      "I due principali:\n• Razor Gestionale: gestionale e prenotazioni online per una barberia di Riccione\n• Questo sito: portfolio con chat e modalità terminale, sul mio VPS",
-    next: ["razor", "sito"],
+      "I tre principali:\n• Razor Gestionale: gestionale e prenotazioni online per una barberia di Riccione\n• App mobile multigiocatore: gioco di gruppo in tempo reale per iPhone e Android, progetto personale\n• Questo sito: portfolio con chat e modalità terminale, sul mio VPS",
+    next: ["razor", "app-mobile", "sito"],
   },
   {
     id: "razor",
@@ -389,6 +389,27 @@ export const intents: Intent[] = [
     answer:
       "Ho sviluppato Razor con Claude Code come pair programmer. Prima un piano di sviluppo a fasi, poi un registro con oltre 80 decisioni motivate, poi test automatici: unit test, test su PostgreSQL ed end-to-end con Playwright. L'agente lavora dentro quei confini e io rivedo ogni passo.",
     next: ["ai-codice", "razor-stack"],
+  },
+  {
+    id: "app-mobile",
+    label: "Hai sviluppato app mobile?",
+    questions: [
+      "hai sviluppato app mobile",
+      "app mobile",
+      "app per iphone",
+      "app per android",
+      "ios",
+      "mobile",
+      "app store",
+      "google play",
+      "gioco multigiocatore",
+      "parlami del gioco",
+      "capacitor",
+      "websocket",
+    ],
+    answer:
+      "Sì: un gioco di gruppo multigiocatore per iPhone e Android, un progetto personale che ho ideato e sviluppato in autonomia, pubblicato su App Store e Google Play. Ognuno gioca dal proprio telefono e la partita è in tempo reale via WebSocket. È in TypeScript, con React e Capacitor per l'app e Node.js per il server, e ha account facoltativi e acquisti in-app.",
+    next: ["progetti", "ai", "frontend"],
   },
   {
     id: "sito",
