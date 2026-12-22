@@ -219,9 +219,11 @@ export const intents: Intent[] = [
       "esperienza precedente",
       "primo lavoro",
       "microservizi",
+      "saas",
+      "multi-tenant",
     ],
     answer:
-      "In Fortech S.r.l. a Rimini, da giugno 2023 ad aprile 2026, ero sviluppatore in un team di sei persone focalizzato sul backend. Sviluppavo in C#/.NET e in Angular, su un'architettura a microservizi con Docker e Kubernetes, e ho usato Elasticsearch. Progettavo e documentavo le API con Swagger/OpenAPI, e mi occupavo di test, versionamento con Git e pratiche di CI/CD.",
+      "In Fortech S.r.l. a Rimini, da giugno 2023 ad aprile 2026, ero sviluppatore in un team di sei persone focalizzato sul backend. Il prodotto era un SaaS multi-tenant per gestire prodotti, ordini, fornitori e vendita in negozio. Sviluppavo in C#/.NET e in Angular, su un'architettura a microservizi con Docker e Kubernetes, e ho usato MongoDB ed Elasticsearch. Progettavo e documentavo le API con Swagger/OpenAPI, e mi occupavo di test, versionamento con Git e pratiche di CI/CD.",
     next: ["backend", "devops"],
   },
   {
@@ -267,7 +269,7 @@ export const intents: Intent[] = [
       "in cosa sei bravo",
     ],
     answer:
-      "Linguaggi: C#, TypeScript, JavaScript, PHP, SQL, HTML/CSS.\nFramework: .NET, Node.js, Angular, Next.js, React, Tailwind CSS.\nDati e DevOps: SQL Server, MySQL, PostgreSQL, Elasticsearch, RabbitMQ, Docker, Kubernetes, Git, CI/CD, Swagger/OpenAPI.\nAI: sviluppo con agenti come Claude Code.",
+      "Linguaggi: C#, TypeScript, JavaScript, PHP, SQL, HTML/CSS.\nFramework: .NET, Node.js, Angular, Next.js, React, Tailwind CSS.\nDati e DevOps: SQL Server, MySQL, PostgreSQL, MongoDB, Elasticsearch, RabbitMQ, Docker, Kubernetes, Git, CI/CD, Swagger/OpenAPI.\nAI: sviluppo con agenti come Claude Code.",
     next: ["backend", "frontend", "devops"],
   },
   {
@@ -297,9 +299,9 @@ export const intents: Intent[] = [
   {
     id: "database",
     label: "Che database usi?",
-    questions: ["database", "sql", "sql server", "mysql", "postgresql", "postgres", "elasticsearch", "drizzle", "orm"],
+    questions: ["database", "sql", "sql server", "mysql", "postgresql", "postgres", "mongodb", "mongo", "nosql", "elasticsearch", "drizzle", "orm"],
     answer:
-      "Ho lavorato con SQL Server e MySQL, e in Fortech ho usato anche Elasticsearch. Per Razor Gestionale ho scelto PostgreSQL con Drizzle ORM, anche per i vincoli che impediscono a due appuntamenti di sovrapporsi.",
+      "Ho lavorato con SQL Server e MySQL, e con MongoDB soprattutto in Fortech, dove ho usato anche Elasticsearch. Per Razor Gestionale ho scelto PostgreSQL con Drizzle ORM, anche per i vincoli che impediscono a due appuntamenti di sovrapporsi.",
     next: ["razor-stack", "backend"],
   },
 
