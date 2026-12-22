@@ -50,6 +50,8 @@ const cases: [string, string][] = [
   ["sai fare app per iphone?", "app-mobile"],
   ["parlami del gioco", "app-mobile"],
   ["conosci elasticsearch?", "database"],
+  ["hai usato mongodb?", "database"],
+  ["hai lavorato su un saas multi-tenant?", "fortech"],
   ["Come è fatto questo sito?", "sito"],
   ["Sei un bot?", "bot"],
   ["come funziona il bot?", "bot"],

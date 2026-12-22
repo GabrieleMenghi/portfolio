@@ -120,9 +120,10 @@ export const experiences: Experience[] = [
     period: "giu 2023 — apr 2026",
     summary: "Rimini. Team di sei persone focalizzato sullo sviluppo backend.",
     highlights: [
+      "SaaS multi-tenant per gestire prodotti, ordini, fornitori e vendita in negozio",
       "Sviluppo backend in C# / .NET",
       "Sviluppo frontend con Angular",
-      "Microservizi con Docker e Kubernetes; utilizzo di Elasticsearch",
+      "Microservizi con Docker e Kubernetes; utilizzo di MongoDB ed Elasticsearch",
       "Progettazione e documentazione di API con Swagger / OpenAPI",
       "Testing, versionamento con Git e pratiche di CI/CD",
     ],
@@ -153,7 +154,7 @@ export const experiences: Experience[] = [
 export const skills: SkillGroup[] = [
   { name: "Linguaggi", items: ["C#", "TypeScript", "JavaScript", "PHP", "SQL", "HTML / CSS"] },
   { name: "Framework", items: [".NET", "Node.js", "Angular", "Next.js", "React", "Tailwind CSS"] },
-  { name: "Dati & DevOps", items: ["SQL Server", "MySQL", "PostgreSQL", "Elasticsearch", "RabbitMQ", "Docker", "Kubernetes", "Git", "CI/CD", "Swagger / OpenAPI"] },
+  { name: "Dati & DevOps", items: ["SQL Server", "MySQL", "PostgreSQL", "MongoDB", "Elasticsearch", "RabbitMQ", "Docker", "Kubernetes", "Git", "CI/CD", "Swagger / OpenAPI"] },
   { name: "AI", items: ["Claude Code", "Sviluppo con agenti AI", "Revisione del codice generato"] },
 ];
 
