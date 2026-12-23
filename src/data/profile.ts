@@ -55,16 +55,16 @@ export const projects: Project[] = [
     slug: "razor-gestionale",
     title: "Razor Gestionale",
     tagline: "Gestionale e prenotazioni online per una barberia di Riccione.",
-    tags: ["Next.js", "TypeScript", "PostgreSQL", "Drizzle", "Docker"],
+    tags: ["Next.js", "TypeScript", "PostgreSQL", "Drizzle", "Expo", "Docker"],
     problem:
       "La barberia aveva solo un sito vetrina: agenda, prenotazioni e clienti si gestivano al telefono e a mano.",
     solution:
-      "Un'unica app installabile per staff e clienti: agenda dei barbieri, prenotazione online in tre passi con approvazione del barbiere, area cliente, email e notifiche push, sito pubblico con SEO. Gira su un VPS con deploy automatico da GitHub Actions.",
-    ai: "Sviluppato con Claude Code come pair programmer. Un piano di sviluppo, un registro con oltre 80 decisioni documentate e test automatici (unit, su PostgreSQL ed end-to-end con Playwright) guidano e verificano il lavoro dell'agente.",
+      "Un sito con gestionale e area cliente: agenda dei barbieri, prenotazione online in tre passi con approvazione del barbiere, email e SEO. Accanto, l'app nativa per iPhone e Android con le notifiche push, in fase di rilascio sugli store. Gira su un VPS con deploy automatico da GitHub Actions.",
+    ai: "Sviluppato con Claude Code come pair programmer. Un piano di sviluppo, un registro con oltre 120 decisioni documentate e test automatici (unit, su PostgreSQL ed end-to-end con Playwright) guidano e verificano il lavoro dell'agente.",
     results: [
       "Prenotazione in tre passi con presa in carico atomica",
-      "PWA installabile con notifiche push",
-      "Verifica in due passaggi per lo staff",
+      "App nativa con notifiche push cifrate",
+      "Accesso unico, con aree separate per staff e clienti",
       "Deploy automatico su VPS con monitoraggio",
     ],
     flow: ["Cliente / Staff", "Caddy", "Next.js", "PostgreSQL", "Worker", "Email · Push"],

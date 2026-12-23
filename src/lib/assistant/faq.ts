@@ -285,7 +285,7 @@ export const intents: Intent[] = [
     label: "Che esperienza hai nel frontend?",
     questions: ["frontend", "angular", "react", "next.js", "nextjs", "interfacce", "css", "tailwind", "ui"],
     answer:
-      "In Fortech ho sviluppato il frontend con Angular, in 2Digit uso Next.js nei progetti interamente in JavaScript. Anche nei miei progetti uso React e Next.js con Tailwind CSS: Razor Gestionale ha un sito pubblico e un'app installabile per staff e clienti, e questo sito è fatto allo stesso modo.",
+      "In Fortech ho sviluppato il frontend con Angular, in 2Digit uso Next.js nei progetti interamente in JavaScript. Anche nei miei progetti uso React e Next.js con Tailwind CSS: in Razor Gestionale ci ho fatto il sito pubblico, il gestionale e l'area cliente, e questo sito è fatto allo stesso modo.",
     next: ["razor", "sito"],
   },
   {
@@ -365,7 +365,7 @@ export const intents: Intent[] = [
       "cos'è razor",
     ],
     answer:
-      "Razor Gestionale è l'app di una barberia di Riccione. Prima avevano solo un sito vetrina, e agenda e prenotazioni si gestivano al telefono. Ora c'è un'unica app installabile per staff e clienti: agenda dei barbieri, prenotazione online in tre passi con approvazione del barbiere, area cliente, email e notifiche push, sito pubblico con SEO. L'ho seguita io dall'analisi al deploy.",
+      "Razor Gestionale è il software di una barberia di Riccione. Prima avevano solo un sito vetrina, e agenda e prenotazioni si gestivano al telefono. Ora c'è un sito con gestionale e area cliente: agenda dei barbieri, prenotazione online in tre passi con approvazione del barbiere ed email. C'è anche l'app nativa per iPhone e Android con le notifiche push, in fase di rilascio sugli store. L'ho seguita io dall'analisi al deploy.",
     next: ["razor-stack", "razor-ai", "razor-prenotazioni"],
   },
   {
@@ -373,7 +373,7 @@ export const intents: Intent[] = [
     label: "Con che tecnologie è fatto Razor?",
     questions: ["stack di razor", "tecnologie di razor", "con cosa hai fatto razor", "architettura di razor", "come è fatto razor"],
     answer:
-      "Next.js e TypeScript, PostgreSQL con Drizzle ORM, Better Auth per gli accessi con verifica in due passaggi per lo staff, pg-boss per email, notifiche e scadenze, Tailwind CSS e shadcn/ui. Gira in Docker su un VPS dietro Caddy, con deploy automatico da GitHub Actions, errori su Sentry e uptime su Better Stack.",
+      "Next.js e TypeScript, PostgreSQL con Drizzle ORM, Better Auth per gli accessi, pg-boss per email, notifiche e scadenze, Tailwind CSS e shadcn/ui. L'app per iPhone e Android è in Expo (React Native). Il server gira in Docker su un VPS dietro Caddy, con deploy automatico da GitHub Actions, errori su Sentry e uptime su Better Stack.",
     next: ["razor-ai", "devops"],
   },
   {
@@ -389,7 +389,7 @@ export const intents: Intent[] = [
     label: "Come hai usato l'AI in Razor?",
     questions: ["come hai usato l'ai in razor", "razor con l'ai", "razor claude code", "hai fatto razor con l'ai"],
     answer:
-      "Ho sviluppato Razor con Claude Code come pair programmer. Prima un piano di sviluppo a fasi, poi un registro con oltre 80 decisioni motivate, poi test automatici: unit test, test su PostgreSQL ed end-to-end con Playwright. L'agente lavora dentro quei confini e io rivedo ogni passo.",
+      "Ho sviluppato Razor con Claude Code come pair programmer. Prima un piano di sviluppo a fasi, poi un registro con oltre 120 decisioni motivate, poi test automatici: unit test, test su PostgreSQL ed end-to-end con Playwright. L'agente lavora dentro quei confini e io rivedo ogni passo.",
     next: ["ai-codice", "razor-stack"],
   },
   {
